@@ -16,7 +16,7 @@ class Library {
         this.Listbooks.push(Listbook);
     }
     showListBooks() {
-        console.log("Danh sách sách trong thư viện:");
+        console.log("Danh sach sach trong thu vien:");
         this.Listbooks.forEach((b, i) => {
             console.log(`${i + 1}. ${b.getInfo()}`);
         });
